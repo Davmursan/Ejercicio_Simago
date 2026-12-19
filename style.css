@@ -322,3 +322,12 @@ form div{
         border: none;
     }
 }
+/*##############################################################*/
+
+/* ############ CSS SUBPÁGINA PLANTAR UN ÁRBOL #############*/
+/* Para esta página aprovecho el formato de la de reciclaje con algún cambio*/
+
+.arbol{
+    width: 55%;
+    margin: 0 auto;
+}
