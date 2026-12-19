@@ -1,0 +1,269 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Creo el menú de navegación*/
+
+nav{
+    display: flex;
+    padding: 50px 30px;
+    margin-left: 100px;
+    
+
+    ul{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    li{
+        list-style: none;
+        gap: 30px;
+    }
+
+    a{
+        text-decoration: none;
+        color: green;   
+        padding: 14px;
+    }
+
+}
+a:hover{
+        color: #fff;
+        background-color: green;
+        border-radius: 10px;
+    }
+
+.activo{
+    background-color: green;
+    color: #fff;
+    border-radius: 10px;
+}
+
+/* Creo el main*/
+
+#encabezado{
+    display: flex;
+    width: 100%;
+    height: 550px;
+    background: url(images/images9.jpeg) no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    
+    
+}
+
+#titulo-principal{
+    color: #fff;
+    font-size: 3.0rem;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 80px;
+
+    
+}
+
+#imagen-header{
+    /*display: flex;
+    width: 300px;
+    height: 300px;
+    box-sizing: border-box;
+    margin-right: 100px;
+    margin-left: -400px;
+    margin-top: 100px;*/
+    display: flex;
+    align-self: center;
+    width: 300px;
+
+
+    img{
+        width: 300px;
+        height: auto;
+        display: block;
+    }
+}
+
+
+
+/* Creo la sección del Footer */
+
+footer{
+    display: flex;
+    padding: 40px;
+    background-color: lightgray;
+}
+
+#rss{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    margin-left: 50px;
+}
+
+#texto-rss{
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+#redes-sociales{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    
+
+    img{
+        width: 50px;
+    }
+}
+
+#texto-footer{
+    display: flex;
+    align-items: center;
+    width: 50%;
+    margin-left: 150px;
+    font-size: 20px;
+    line-height: 25px;
+    color: green;
+}
+
+/*#############################################################################################################*/
+
+/* AQUÍ VOY A HACER EL CSS DE INICIO */
+
+/* .container-principal igual para todos(menos inicio, por ahora)*/
+.container-principal{
+    display: flex;
+    width: 100%;
+    padding: 50px 0;
+    margin-left: 100px;
+}
+
+/* .titulo-main igual para todos */
+.titulo-main h1{
+    color: green;
+    font-size: 2.4rem;
+    max-width: 734px;
+    margin-bottom: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+/*####################################################################################*/
+
+/* Imagen del Main inicio*/
+.imagen-main{
+    margin-bottom: 50px;
+}
+
+/* Hago la sección de las tarjetas*/
+
+#container-tarjetas{
+    display: flex;
+    text-align: left;
+    width: 80%;
+    gap: 20px;
+    max-width: 887px;
+    margin-bottom: 30px;
+}
+
+.tarjeta{
+    width: 30%;
+
+    h2{
+        color: green;
+        margin-bottom: 15px;
+    }
+
+    p{
+        line-height: 25px;
+        color: gray;
+        font-size: 16px;
+    }
+}
+
+/* Hago la sección de la filosofía */
+
+#container-filosofia{
+    width: 80%;
+}
+
+#tarjeta-filosofia{
+    width: 88%;
+
+    h2{
+        color: green;
+        margin-bottom: 15px;
+    }
+
+    hr{
+        margin-bottom: 15px;
+    }
+
+    p{
+        line-height: 25px;
+        color: grey;
+        font-size: 16px;
+    }
+
+    a{
+        color: green;
+    }
+
+    mark{
+        background-color: #000;
+    }
+}
+
+
+
+#container-secundario{
+    width: 80%;
+}
+
+/*###########################################################*/
+
+/* Sección Submenú: esta sección es igual para todos*/
+
+.submenu{
+    margin-right: 350px;
+    margin-top: -120px;
+    
+    ul{
+        width: 450px;
+        display: block;
+        background-color: #5d9e5d;
+
+    }
+
+    li{
+        display: flex;
+        padding: 10px;
+        align-items: center;
+        
+    }
+
+    a{
+        color: #fff;
+        font-weight: bold;
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+
+    li:hover{
+        background-color: lightgray;
+
+    }
+}
+
+.submenu{
+    a:hover{
+        background: none;
+    }
+}

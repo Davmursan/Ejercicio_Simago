@@ -1,0 +1,219 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Creo el menú de navegación*/
+
+nav{
+    display: flex;
+    padding: 50px 30px;
+    margin-left: 100px;
+    
+
+    ul{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    li{
+        list-style: none;
+        gap: 30px;
+    }
+
+    a{
+        text-decoration: none;
+        color: green;   
+        padding: 14px;
+    }
+
+    a:hover{
+        color: #fff;
+        background-color: green;
+        border-radius: 10px;
+    }
+}
+
+#encabezado{
+    display: flex;
+    width: 100%;
+    height: 550px;
+    background: url(images/images9.jpeg) no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    
+    
+}
+
+#titulo-principal{
+    color: #fff;
+    font-size: 3.0rem;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 80px;
+
+    
+}
+
+#imagen-header{
+    /*display: flex;
+    width: 300px;
+    height: 300px;
+    box-sizing: border-box;
+    margin-right: 100px;
+    margin-left: -400px;
+    margin-top: 100px;*/
+    display: flex;
+    align-self: center;
+    width: 300px;
+
+
+    img{
+        width: 300px;
+        height: auto;
+        display: block;
+    }
+}
+
+
+
+/* Creamos la sección del Footer */
+
+footer{
+    display: flex;
+    padding: 40px;
+    background-color: lightgray;
+}
+
+#rss{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    margin-left: 50px;
+}
+
+#texto-rss{
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+#redes-sociales{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+
+    img{
+        width: 50px;
+    }
+}
+
+#texto-footer{
+    display: flex;
+    align-items: center;
+    width: 50%;
+    margin-left: 150px;
+    font-size: 20px;
+    line-height: 25px;
+    color: green;
+}
+
+/*#####################################################################################################################*/
+
+
+
+/* .container-principal igual para todos(menos inicio, por ahora)*/
+.container-principal{
+    display: flex;
+    width: 100%;
+    padding: 50px 0;
+    margin-left: 100px;
+}
+
+/* .titulo-main igual para todos */
+.titulo-main h1{
+    color: green;
+    font-size: 2.4rem;
+    max-width: 734px;
+    margin-bottom: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*########################################################*/
+
+/* parrafo exclusivo sobrenosotros*/
+.parrafo-main-sobreNosotros{
+    width: 65%;
+    line-height: 25px;
+
+}
+
+/* .imagen-main solo en sobreNosotros */
+.imagen-main{
+    width: 80%;
+    display: flex;
+    margin-bottom: 30px;
+}
+
+
+/*##################################################################################################*/
+
+
+
+
+
+
+
+/* Sección Submenú: esta sección es igual para todos*/
+.submenu{
+    margin-right: 350px;
+    margin-top: -120px;
+    
+    ul{
+        width: 450px;
+        display: block;
+        background-color: #5d9e5d;
+
+    }
+
+    li{
+        display: flex;
+        padding: 10px;
+        align-items: center;
+        
+    }
+
+    a{
+        color: #fff;
+        font-weight: bold;
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+
+    li:hover{
+        background-color: lightgray;
+
+    }
+
+    a:hover{
+        background: none;
+    }
+}
+
+
+
+.activo-submenu{
+    background-color: lightgray;
+    color: #fff;
+
+}
+
+.activo{
+    background-color: green;
+    color: #fff;
+    border-radius: 10px;
+}
