@@ -125,7 +125,11 @@ footer{
 }
 
 
-/* AÑADO COSAS COMUNES */
+#container-secundario-Inicio{
+    width: 80%;
+}
+
+/* #################### AÑADO COSAS COMUNES ###################*/
 
 /* .container-principal igual para todos(menos inicio, por ahora)*/
 .container-principal{
@@ -134,6 +138,8 @@ footer{
     padding: 50px 0;
     margin-left: 100px;
 }
+
+
 
 /* .titulo-main igual para todos */
 .titulo-main h1{
@@ -195,8 +201,9 @@ footer{
     color: #fff;
     border-radius: 10px;
 }
+/* ############################################################ */
 
-
+/* ################# SECCIÓN FORMULARIO CONTACTO ###############*/
 
 .seccion-formulario{
     width: 80%;
@@ -223,3 +230,50 @@ form div{
         max-width: 600px;
     }
 }
+
+/*#############################################################*/
+
+/* ################## SECCIÓN PÁGINA SERVICIOS #################*/
+
+.servicios{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+    
+    h2{
+        color: green;
+        font-size: 2rem;
+        margin-bottom: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    p{
+        color: grey;
+        font-size: 18px;
+        line-height: 25px;
+        margin-bottom: 30px;
+    }
+
+    button{
+        background-color: green;
+        color: #fff;
+        font-weight: bold;
+        padding: 15px;
+        border-radius: 8px;
+        border: none;
+    }
+
+
+    img{
+        width: 400px;
+    }
+}
+
+.container-secundario-servicios{
+    width: 80%;
+    margin: 0 auto;
+    max-width: 900px;
+}
+
+/* ########################################################### */
