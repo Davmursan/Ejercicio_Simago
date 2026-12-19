@@ -112,13 +112,9 @@ footer{
     color: green;
 }
 
-#container-secundario-Inicio{
-    width: 80%;
-}
-
 /* #################### AÑADO COSAS COMUNES ###################*/
 
-/* .container-principal igual para todos(menos inicio, por ahora)*/
+/* .container-principal igual para todos*/
 .container-principal{
     display: flex;
     width: 100%;
@@ -184,39 +180,169 @@ aside{
     color: #fff;
     border-radius: 10px;
 }
-/* ############################################################ */
+/* ################# INICIO ######################### */
+
+/* Imagen del Main inicio*/
+.imagen-main{
+    margin-bottom: 50px;
+}
+
+#container-secundario-Inicio{
+    width: 80%;
+}
+
+/* Hago la sección de las tarjetas*/
+
+#container-tarjetas{
+    display: flex;
+    text-align: left;
+    width: 80%;
+    gap: 20px;
+    max-width: 887px;
+    margin-bottom: 30px;
+}
+
+.tarjeta{
+    width: 30%;
+
+    h2{
+        color: green;
+        margin-bottom: 15px;
+    }
+
+    p{
+        line-height: 25px;
+        color: gray;
+        font-size: 16px;
+    }
+}
+
+/* Hago la sección de la filosofía */
+
+#container-filosofia{
+    width: 80%;
+}
+
+#tarjeta-filosofia{
+    width: 88%;
+
+    h2{
+        color: green;
+        margin-bottom: 15px;
+    }
+
+    hr{
+        margin-bottom: 15px;
+    }
+
+    p{
+        line-height: 25px;
+        color: grey;
+        font-size: 16px;
+    }
+
+    a{
+        color: green;
+    }
+
+    mark{
+        background-color: #000;
+    }
+}
+
+/*########## CSS EXCLUSIVO DE SOBRE NOSOTROS #######################*/
+
+/* parrafo exclusivo sobrenosotros*/
+.parrafo-main-sobreNosotros{
+    width: 70%;
+    line-height: 25px;
+    font-size: 20px;
+
+}
+
+/* .imagen-main solo en sobreNosotros */
+.imagen-main{
+    width: 100%;
+    display: flex;
+    margin-bottom: 30px;
+}
+
+
+/*##################### CLIENTES ##############################*/
+/* Parrafos clientes */
+.parrafo-cliente{
+    display: flex;
+    width: 95%;
+    line-height: 25px;
+    font-size: 20px;
+    gap: 30px;
+    margin-bottom: 50px;
+    color: gray;
+}
+
+.parrafo-verde{
+    color: green;
+    font-size: 2rem;
+    width: 90%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
 
 /* ################# SECCIÓN FORMULARIO CONTACTO ###############*/
 
 .seccion-formulario{
     width: 80%;
+    margin-left: 100px;
 }
 
+form{
+    margin-bottom: 30px;
+}
 
 form div{
     display: flex;
     flex-direction: column;
-    
-    span{
-        color: red;
-    }
-    
-    input{
-        height: 30px;
+
+    input:not([type="checkbox"],[type="button"]){
+        height: 40px;
         margin: 10px 0;
         max-width: 300px;
     }
 
     textarea{
         margin: 10px 0;
-        height: 100px;
+        height: 200px;
         max-width: 600px;
     }
 }
 
+.politica{
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.btn-form{
+    width: 100px;
+    height: auto;
+    padding: 15px 10px;
+    background-color: green;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+span{
+    color: red;
+}
+
 /*#############################################################*/
 
-/* ################## SECCIÓN PÁGINA SERVICIOS #################*/
+/* ################## SECCIÓN PÁGINA SERVICIOS / CULTIVO ECOLÓGICO #################*/
 
 .servicios{
     display: flex;
@@ -245,6 +371,7 @@ form div{
         padding: 15px;
         border-radius: 8px;
         border: none;
+        cursor: pointer;
     }
 
 
@@ -279,6 +406,7 @@ form div{
     width: 90%;
     margin-bottom: 40px;
 }
+
 .section-tarjetas{
     display: flex;
     flex-wrap: wrap;
@@ -290,8 +418,6 @@ form div{
     flex-direction: column;
     flex: 1;
     
-
-
     h2{
         color: green;
         margin-bottom: 15px;
@@ -331,3 +457,5 @@ form div{
     width: 55%;
     margin: 0 auto;
 }
+
+/* Para la subpágina de cultivo ecológico utilizo los mismos estilos de la de servicios */
