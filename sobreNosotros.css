@@ -152,7 +152,7 @@ footer{
 
 /* .imagen-main solo en sobreNosotros */
 .imagen-main{
-    width: 80%;
+    width: 100%;
     display: flex;
     margin-bottom: 30px;
 }
