@@ -4,6 +4,14 @@
     box-sizing: border-box;
 }
 
+:root{
+    --color-enlaces-titulos: #0abd25;
+    --color-fondo-submenu:#5d9e5d;
+    --color-activo-submenu:#9dd39d;
+    --color-hover-submenu: #9dd39d;
+    --color-enlace-activo: #46ac24;
+    --color-enlace-hover: #46ac24;
+}
 /* Creo el menú de navegación*/
 
 nav{
@@ -24,13 +32,14 @@ nav{
 
     a{
         text-decoration: none;
-        color: green;   
+        color: var(--color-enlaces-titulos);   
+        font-weight: bold;
         padding: 14px;
     }
 
     a:hover{
         color: #fff;
-        background-color: green;
+        background-color: var(--color-enlace-hover);
         border-radius: 10px;
     }
 }
@@ -124,7 +133,7 @@ footer{
 
 /* .titulo-main igual para todos */
 .titulo-main h1{
-    color: green;
+    color: var(--color-enlaces-titulos);
     font-size: 2.4rem;
     max-width: 734px;
     margin-bottom: 50px;
@@ -142,7 +151,7 @@ aside{
     ul{
         width: 450px;
         display: block;
-        background-color: #5d9e5d;
+        background-color: var(--color-fondo-submenu);
         border-radius: 8px 8px 8px 8px;
     }
 
@@ -162,7 +171,7 @@ aside{
     }
 
     li:hover{
-        background-color: lightgray;
+        background-color: var(--color-hover-submenu);
         
     }
 
@@ -180,14 +189,20 @@ aside{
 }
 
 .activo-submenu{
-    background-color: lightgray;
+    background-color: var(--color-activo-submenu);
     color: #fff;
-    border-radius: 0 0 8px 8px;
+}
 
+.activo-submenu:first-child{
+    border-radius: 8px 8px 0 0;
+}
+
+.activo-submenu:last-child{
+    border-radius: 0 0 8px 8px;
 }
 
 .activo{
-    background-color: green;
+    background-color: var(--color-enlace-activo);
     color: #fff;
     border-radius: 10px;
 }
@@ -215,14 +230,15 @@ aside{
 
 .tarjeta{
     width: 30%;
-display: flex;
+    display: flex;
+    flex-direction: column;
     text-align: left;
     width: 80%;
     gap: 20px;
     max-width: 887px;
     margin-bottom: 30px;
     h2{
-        color: green;
+        color: var(--color-enlaces-titulos);
         margin-bottom: 15px;
     }
 
@@ -243,7 +259,7 @@ display: flex;
     width: 88%;
 
     h2{
-        color: green;
+        color: var(--color-enlaces-titulos);
         margin-bottom: 15px;
     }
 
@@ -258,7 +274,7 @@ display: flex;
     }
 
     a{
-        color: green;
+        color: var(--color-enlaces-titulos);
     }
 
     mark{
@@ -343,7 +359,7 @@ form div{
     width: 100px;
     height: auto;
     padding: 15px 10px;
-    background-color: green;
+    background-color: var(--color-enlace-activo);
     color: #fff;
     font-weight: bold;
     border: none;
@@ -367,7 +383,7 @@ span{
     margin-bottom: 40px;
     
     h2{
-        color: green;
+        color: var(--color-enlaces-titulos);
         font-size: 2rem;
         margin-bottom: 20px;
         font-family: Arial, Helvetica, sans-serif;
@@ -381,7 +397,7 @@ span{
     }
 
     button{
-        background-color: green;
+        background-color: var(--color-enlace-activo);
         color: #fff;
         font-weight: bold;
         padding: 15px;
@@ -435,7 +451,7 @@ span{
     flex: 1;
     
     h2{
-        color: green;
+        color: var(--color-enlaces-titulos);
         margin-bottom: 15px;
     }
 
@@ -454,7 +470,7 @@ span{
     }
 
     button{
-        background-color: green;
+        background-color: var(--color-enlace-activo);
         color: #fff;
         font-weight: bold;
         padding: 10px 20px;
@@ -488,7 +504,7 @@ span{
 }
 
 .titulo-main-proyecto h1{
-    color: green;
+    color: var(--color-enlaces-titulos);
     font-size: 2.4rem;
     margin-bottom: 50px;
     font-family: Arial, Helvetica, sans-serif;
@@ -512,7 +528,7 @@ span{
     flex: 1;
     
     h2{
-        color: green;
+        color: var(--color-enlaces-titulos);
         margin-bottom: 15px;
     }
 
@@ -526,8 +542,10 @@ span{
     img{
         width: 100%;
         height: 200px;
-        object-fit: contain;
         margin-bottom: 15px;
     }
+}
 
+.tarjeta-proyecto:nth-child(2) .img-proyecto{
+    object-fit: contain;
 }
